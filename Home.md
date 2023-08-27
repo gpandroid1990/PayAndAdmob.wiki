@@ -1,1 +1,1 @@
-# Google Play商店设置
+# 这里主要介绍Google支付和Admob广告集成的一些知识
